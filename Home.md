@@ -2,7 +2,7 @@
 This repository contains scripts for working with UCVM_Plotting data and metadata files. These utilities may be useful for users that want to create their own plots from UCVM data. 
 
 # UCVM and UCVM_Plotting programs
-These scripts are useful for users using [[UCVM]] and [[UCVM_Plotting]] programs. Both of these are SCEC developed research software tools for working with seismic velocity models.
+These scripts are useful for users using [https://github.com/SCECcode/ucvm.git | UCVM] and [https://github.com/SCECcode/ucvm_plotting.git | UCVM_Plotting]] programs. Both of these are SCEC developed research software tools for working with seismic velocity models.
 
 Users can install UCVM on their Linux computers, or run a Docker image. Then they can use UCVM_Plotting utilities to query UCVM and create PNG plots of material properties from selected seismic velocity models. UCVM_Plotting simplifies the process of creating plots, by accepting input parameters, and discretizing the specific regions into query points, calling UCVM to retrieve the seismic properties of interest, then creating a matplotlib-based plot as a PNG file, a data file, and a metadata file.
 
